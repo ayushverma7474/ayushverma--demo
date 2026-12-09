@@ -17,3 +17,9 @@ document.write('java script')
 	var n=prompt('Enter your name');
 	document.write('Welcome ',n,' you are the Team Leader');
 	*/
+	//wap to accept length and breadth of rectangle and print its	perimeter.
+  /*
+   var l=parseInt(prompt('Enter length of rectangle'));
+   var b=parseInt(prompt('Enter breadth of rectangle'));
+   document.write('perimeter = ',2*(l+b));
+	*/
