@@ -6,11 +6,13 @@ document.write('java script')
   c=a*b;
   document.write('product is:-',c);
    */
+   //wap to accept temperature in degree c convert it into degree f 
 /*  
    var f=parseFloat(prompt('Enter temperature in c'));
    c=(f-32)/9*5;
    document.write('temperature converted in fahrenheit is:-',c)
 	*/
+	//string input
 /*
 	var n=prompt('Enter your name');
 	document.write('Welcome ',n,' you are the Team Leader');
