@@ -11,3 +11,7 @@ document.write('java script')
    c=(f-32)/9*5;
    document.write('temperature converted in fahrenheit is:-',c)
 	*/
+/*
+	var n=prompt('Enter your name');
+	document.write('Welcome ',n,' you are the Team Leader');
+	*/
