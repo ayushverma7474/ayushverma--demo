@@ -38,3 +38,8 @@ document.write('java script')
   var age=parseInt(prompt('Enter your age'));
   document.write('Welcome ' ,name, ' u r ' ,age, ' years old!!');  
 	*/
+	//float
+	/*
+	var t=parseFloat(prompt('Enter temperature of today'));
+	document.write('Today temperature is ',t);
+   */
