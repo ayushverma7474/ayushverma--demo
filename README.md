@@ -49,3 +49,22 @@ document.write('java script')
    var age=parseInt(prompt('Enter your age'));
    document.write('well well ',name, ' u r actually ',age+10,' years old');
    */
+   //boolean
+   /*
+     var a=true;
+     document.write(a);
+     var a=10,b=2;
+     document.write('<p>',a<2);
+	 */
+	 /*
+    //null
+      var a=null;
+      document.write(a);
+    */
+    //Non primitive data type
+       //oject
+	   /*
+    var rec={'Aman':1254,'Naman':1258,'Jai':1296,'Ishan':1274,'Karan':1236};
+   document.write(rec.Jai);
+   document.write('<p>',rec.karan);
+   */
