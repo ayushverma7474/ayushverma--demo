@@ -32,7 +32,7 @@ document.write('java script')
   var a='dfg',b=6;
   document.write('<p>product is:- ',a*b);	
 	*/
-	//float
+	//string
   /*
   var name=prompt('Enter your name');
   var age=parseInt(prompt('Enter your age'));
