@@ -6,3 +6,8 @@ document.write('java script')
   c=a*b;
   document.write('product is:-',c);
    */
+/*  
+   var f=parseFloat(prompt('Enter temperature in c'));
+   c=(f-32)/9*5;
+   document.write('temperature converted in fahrenheit is:-',c)
+	*/
