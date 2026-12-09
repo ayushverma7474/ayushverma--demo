@@ -23,3 +23,12 @@ document.write('java script')
    var b=parseInt(prompt('Enter breadth of rectangle'));
    document.write('perimeter = ',2*(l+b));
 	*/
+	//int
+  /*
+  var a=15,b=6;
+  document.write('<p>product is:- ',a*b);
+  var a=15,b=6.65;
+  document.write('<p>product is:- ',a*b);
+  var a='dfg',b=6;
+  document.write('<p>product is:- ',a*b);	
+	*/
