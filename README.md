@@ -68,3 +68,9 @@ document.write('java script')
    document.write(rec.Jai);
    document.write('<p>',rec.karan);
    */
+   //Array-
+   /*
+   var a=[25,87,56,95,44];
+   document.write(a[2]);
+   document.write('<p>',a[200]);
+   */
