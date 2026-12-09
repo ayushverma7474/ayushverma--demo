@@ -43,3 +43,9 @@ document.write('java script')
 	var t=parseFloat(prompt('Enter temperature of today'));
 	document.write('Today temperature is ',t);
    */
+   //wap to accept name and age of user and print both after adding 10 years to his age.
+   /*
+   var name=prompt('Enter your name');
+   var age=parseInt(prompt('Enter your age'));
+   document.write('well well ',name, ' u r actually ',age+10,' years old');
+   */
